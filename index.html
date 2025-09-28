@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moje Hobby</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Moje Hobby</h1>
+      <nav>
+        <ul>
+          <li><a href="#o-mnie">O mnie</a></li>
+          <li><a href="#BMW"></a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="o-mnie" class="section">
+      <div class="container">
+        <h2>O moim hobby</h2>
+        <p>
+          Moim hobby są samochody oraz robienie zdjęć. Interesuję się motoryzacją, lubię oglądać różne modele aut i poznawać ich możliwości. 
+          Fascynują mnie zarówno nowoczesne samochody, jak i klasyczne pojazdy.
+          Drugą moją pasją jest fotografia. Lubię robić zdjęcia, ponieważ dzięki temu mogę zatrzymać chwile i pokazać to, co mnie interesuje. 
+          Często łączę obie pasje – fotografuję auta. Sprawia mi to dużo satysfakcji, ponieważ mogę połączyć zamiłowanie do motoryzacji z kreatywnością i tworzeniem ciekawych ujęć.
+        </p>
+      </div>
+    </section>
+    <section id="galeria" class="section bg-light">
+      <div class="container">
+        <h2>Galeria</h2>
+        <div class="grid-gallery">
+          <img src="hobby1.jpg" alt="Zdjęcie 1">
+          <img src="hobby2.jpg" alt="Zdjęcie 2">
+          <img src="hobby3.jpg" alt="Zdjęcie 3">
+          <img src="hobby4.jpg" alt="Zdjęcie 4">
+        </div>
+      </div>
+    </section>
+    <section id="kontakt" class="section">
+      <div class="container">
+        <h2>Kontakt</h2>
+        <form>
+          <label for="name">Imię</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Wiadomość</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit">Wyślij</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Autor: Piotr Szewczyk, Klasa 5ti2 2025</p>
+  </footer>
+</body>
+</html>
